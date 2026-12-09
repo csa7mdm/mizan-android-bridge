@@ -1,0 +1,1 @@
+Local-first Android companion for Mizan multi-agent approvals over LAN/Tailscale.
