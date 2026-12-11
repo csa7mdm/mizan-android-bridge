@@ -25,5 +25,19 @@
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
+
+        <service
+            android:name=".notify.MizanSseForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <receiver
+            android:name=".notify.ApprovalActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="dev.maqam.mizanbridge.ACTION_APPROVE" />
+                <action android:name="dev.maqam.mizanbridge.ACTION_REJECT" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>
